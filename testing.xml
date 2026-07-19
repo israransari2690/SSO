@@ -1,0 +1,26 @@
+<suite name="Suite" parallel="tests" thread-count="2">
+
+    ```
+    <listeners>
+        <listener class-name="utils.RetryListener"/>
+    </listeners>
+
+    <test name="Chrome_Test">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.LoginTest.LoginTest"/>
+            <class name = "tests.LoginTest.ResetPasswordTest"/>
+            <class name="tests.Dashboard.DashboardNavigationTest"/>
+            <class name="tests.Branches.CreatingBranchTest"/>
+            <class name = "tests.Branches.BranchSearchTest"/>
+        </classes>
+    </test>
+
+<!--    <test name="Edge_Test">-->
+<!--        <parameter name="browser" value="edge"/>-->
+<!--        <classes>-->
+<!--            <class name="tests.LoginTest.LoginTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+</suite>
